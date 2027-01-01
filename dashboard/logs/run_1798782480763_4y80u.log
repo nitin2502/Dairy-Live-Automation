@@ -1,0 +1,59 @@
+[11:18:00 AM] Starting: Milk Collection (npm run test:milk-collection)
+
+> dairy-live-automation@1.0.0 test:milk-collection
+> playwright test --project=milk-collection --headed
+
+◇ injected env (4) from .env
+◇ injected env (0) from .env
+
+Running 2 tests using 1 worker
+
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+[Auth Setup] Checking existing session validity on server...
+[Auth Setup] Existing session has EXPIRED (redirected to /login). Re-authenticating...
+[Auth Setup] Logging in to generate fresh authentication state...
+[Auth Setup] Fresh authentication state successfully saved to C:\Users\niting\Dairy Live Automation\.auth\user.json
+  ok 1 [setup] › tests\auth.setup.ts:11:1 › authenticate and save storage state (5.8s)
+◇ injected env (0) from .env
+
+📊 Live Excel Report will be written to:
+   C:\Users\niting\Dairy Live Automation\Milk_Collection_Live_Report_2027-01-01_11-18-10.xlsx
+
+[Step 0] Navigating to Dashboard...
+[Step 1] Clicking on Procurement...
+[Step 2] Clicking on Milk Procurement -> Farmer Milk Collection...
+[Step 3] Clicking on + Add Collection button...
+[Step 4] Add Milk Collection page opened.
+[Data] Loaded 1 hardcoded milk collection record(s) from screenshot.
+
+===============================================================
+🚀 Starting Milk Collection entry for 1 records in a single browser...
+===============================================================
+
+  → [Entry 1/1] Setting up form defaults...
+  → [Entry 1/1] Filling details for Account No. 1470...
+    → Account No. "1470" entered & verified. Triggering search...
+  ℹ️ [Popup] Clicking "Yes" on popup dialog: "Confirmation close The Collection Of This Farmer Is Already Been Taken For This Date And Shift. Do You Want To Make Another Collection? NoYe"
+    → Filling Qty: 5
+    → Filling FAT: 4
+    → Filling SNF: 8
+  → [Entry 1/1] Submitting (Rate: 30.00, Amount: 150.00)...
+  ✓ [Entry 1/1] (6.3s) SUCCESS: Acct 1470 (CHANGDEV PUNDALIK BARAVAKAR) | Qty: 5 | FAT: 4 | Rate: 30.00 | Amt: 150.00
+
+===============================================================
+🏁 Milk Collection Batch Run Finished in 6.7s (Avg: 6.7s / entry)
+   • Total Processed : 1
+   • Successful       : 1
+   • Duplicates       : 0
+   • Failed/Errors    : 0
+
+📁 Live Excel Report Generated At:
+   C:\Users\niting\Dairy Live Automation\Milk_Collection_Live_Report_2027-01-01_11-18-10.xlsx
+===============================================================
+
+  ok 2 [milk-collection] › tests\milkCollection.spec.ts:59:3 › Farmer Milk Collection Flow (Hardcoded Screenshot Data) › navigate from dashboard and add milk collection entry using hardcoded screenshot values (12.1s)
+
+  2 passed (20.7s)
+
+[11:18:22 AM] Finished: PASSED (exit code 0, 21.9s)

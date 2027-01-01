@@ -1,0 +1,26 @@
+[11:17:32 AM] Starting: Login (Keep Open) (npm run test:login-open)
+
+> dairy-live-automation@1.0.0 test:login-open
+> playwright test --project=login-open --headed
+
+◇ injected env (4) from .env
+◇ injected env (0) from .env
+
+Running 1 test using 1 worker
+
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+[Login] Opening login page...
+[Login] Logging in...
+[Login] Session saved to C:\Users\niting\Dairy Live Automation\.auth\user.json
+
+===============================================================
+  LOGIN SUCCESSFUL - Browser will remain open.
+  Close the browser window (or press Ctrl+C here) when done.
+===============================================================
+
+  ok 1 [login-open] › tests\loginKeepOpen.spec.ts:11:1 › login and keep browser open (20.4s)
+
+  1 passed (21.8s)
+
+[11:17:56 AM] Finished: PASSED (exit code 0, 23.0s)

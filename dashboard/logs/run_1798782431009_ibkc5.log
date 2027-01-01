@@ -1,0 +1,19 @@
+[11:17:11 AM] Starting: Login Test (npm run test:login)
+
+> dairy-live-automation@1.0.0 test:login
+> playwright test tests/login.spec.ts
+
+◇ injected env (4) from .env
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+
+Running 2 tests using 1 worker
+
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok 1 [login] › tests\login.spec.ts:15:3 › Login Page Tests (POM) › should display login page elements correctly (1.9s)
+  ok 2 [login] › tests\login.spec.ts:25:3 › Login Page Tests (POM) › should solve captcha via OCR and login successfully (4.1s)
+
+  2 passed (7.5s)
+
+[11:17:19 AM] Finished: PASSED (exit code 0, 8.8s)

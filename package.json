@@ -1,0 +1,32 @@
+{
+  "name": "dairy-live-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:setup": "playwright test --project=setup",
+    "test:farmer": "playwright test --project=farmer-registration --headed",
+    "test:customer": "playwright test --project=customer-registration --headed",
+    "test:milk-collection": "playwright test --project=milk-collection --headed",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:login-open": "playwright test --project=login-open --headed",
+    "test:report": "playwright show-report",
+    "dashboard": "node dashboard/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "dotenv": "^18.0.9",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "tesseract.js": "^7.0.0",
+    "xlsx": "^0.18.5"
+  }
+}

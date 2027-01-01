@@ -1,0 +1,38 @@
+[
+  {
+    "id": "run_1798782480763_4y80u",
+    "testId": "milk-collection",
+    "title": "Milk Collection",
+    "commandLabel": "npm run test:milk-collection",
+    "status": "passed",
+    "exitCode": 0,
+    "startedAt": "2027-01-01T05:48:00.763Z",
+    "endedAt": "2027-01-01T05:48:22.683Z",
+    "durationMs": 21920,
+    "logFile": "run_1798782480763_4y80u.log"
+  },
+  {
+    "id": "run_1798782452979_0rhs9",
+    "testId": "login-open",
+    "title": "Login (Keep Open)",
+    "commandLabel": "npm run test:login-open",
+    "status": "passed",
+    "exitCode": 0,
+    "startedAt": "2027-01-01T05:47:32.979Z",
+    "endedAt": "2027-01-01T05:47:56.028Z",
+    "durationMs": 23049,
+    "logFile": "run_1798782452979_0rhs9.log"
+  },
+  {
+    "id": "run_1798782431009_ibkc5",
+    "testId": "login",
+    "title": "Login Test",
+    "commandLabel": "npm run test:login",
+    "status": "passed",
+    "exitCode": 0,
+    "startedAt": "2027-01-01T05:47:11.009Z",
+    "endedAt": "2027-01-01T05:47:19.825Z",
+    "durationMs": 8816,
+    "logFile": "run_1798782431009_ibkc5.log"
+  }
+]
